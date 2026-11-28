@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff8f2" />
+  <meta name="description" content="Zoomee - không gian luyện tập IELTS Pre-IELTS trình độ A2-B1." />
+  <title>Zoomee — Learn a little. Grow a lot.</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Zoomee trang chủ">
+        <img src="logo.svg" alt="" class="brand-mark" />
+        <span class="brand-name">zoomee<span>.</span><small>PRE-IELTS CLUB</small></span>
+      </a>
+
+      <div class="side-label">không gian học tập</div>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span><span>tổng quan</span></button>
+        <button class="nav-item" data-page="listening"><span class="nav-icon skill-blue">♫</span><span>listening</span><span class="nav-count" id="count-listening">0</span></button>
+        <button class="nav-item" data-page="speaking"><span class="nav-icon skill-purple">◉</span><span>speaking</span><span class="nav-count" id="count-speaking">0</span></button>
+        <button class="nav-item" data-page="reading"><span class="nav-icon skill-green">▤</span><span>reading</span><span class="nav-count" id="count-reading">0</span></button>
+        <button class="nav-item" data-page="writing"><span class="nav-icon skill-orange">✎</span><span>writing</span><span class="nav-count" id="count-writing">0</span></button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="mini-promo">
+          <div class="mini-spark">✦</div>
+          <strong>little steps,<br />big progress.</strong>
+          <p>mỗi ngày một chút<br />tiếng Anh tốt hơn.</p>
+          <div class="promo-dots"><i></i><i></i><i></i></div>
+        </div>
+        <div class="sidebar-foot"><span class="online-dot"></span> your learning space</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button>
+        <div class="breadcrumb"><span>your space</span><b>/</b><strong id="breadcrumbCurrent">tổng quan</strong></div>
+        <div class="top-actions">
+          <div class="level-pill"><span class="level-star">✦</span> A2 — B1</div>
+          <button class="teacher-toggle" id="teacherToggle" aria-pressed="false"><span class="teacher-icon">♙</span><span id="teacherToggleText">chế độ giáo viên</span><span class="toggle-track"><i></i></span></button>
+          <div class="avatar">Z</div>
+        </div>
+      </header>
+
+      <div class="page-wrap">
+        <section class="page active" id="page-home">
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-line"></span> YOUR PRE-IELTS JOURNEY</div>
+              <h1>hello, language<br /><span>explorer</span><b class="wave">✦</b></h1>
+              <p class="welcome-copy">mỗi kỹ năng là một hành trình nhỏ. bắt đầu từ hôm nay nhé!</p>
+              <div class="welcome-chips"><span>✦ học theo nhịp độ của bạn</span><span>•</span><span>level A2–B1</span></div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+              <div class="hero-note note-one">hello!</div><div class="hero-note note-two">learn<br />& grow</div>
+              <div class="hero-book"><div class="book-spine"></div><div class="book-page"><span>ABC</span><i></i><i></i><i></i><b>✦</b></div></div>
+              <div class="hero-pencil"></div><div class="hero-star star-one">✦</div><div class="hero-star star-two">✳</div><div class="hero-star star-three">✧</div>
+            </div>
+          </div>
+
+          <div class="section-heading stats-heading"><div><span class="section-kicker">YOUR LEARNING SPACE</span><h2>chọn kỹ năng để bắt đầu</h2></div><span class="soft-label">4 skills · one goal</span></div>
+          <div class="skill-grid">
+            <button class="skill-card listening-card" data-open-skill="listening">
+              <div class="skill-card-top"><span class="skill-symbol">♫</span><span class="card-arrow">↗</span></div>
+              <div class="skill-card-info"><span class="skill-overline">SKILL 01</span><h3>Listening</h3><p>train your ears, catch every word.</p></div>
+              <div class="skill-card-bottom"><span><b id="home-count-listening">0</b> tài liệu</span><span class="skill-level">A2 — B1</span></div>
+              <div class="card-decoration decor-wave">∿∿∿</div>
+            </button>
+            <button class="skill-card speaking-card" data-open-skill="speaking">
+              <div class="skill-card-top"><span class="skill-symbol">◉</span><span class="card-arrow">↗</span></div>
+              <div class="skill-card-info"><span class="skill-overline">SKILL 02</span><h3>Speaking</h3><p>find your voice, speak with confidence.</p></div>
+              <div class="skill-card-bottom"><span><b id="home-count-speaking">0</b> tài liệu</span><span class="skill-level">A2 — B1</span></div>
+              <div class="card-decoration decor-bubble">“</div>
+            </button>
+            <button class="skill-card reading-card" data-open-skill="reading">
+              <div class="skill-card-top"><span class="skill-symbol">▤</span><span class="card-arrow">↗</span></div>
+              <div class="skill-card-info"><span class="skill-overline">SKILL 03</span><h3>Reading</h3><p>read smart, discover more.</p></div>
+              <div class="skill-card-bottom"><span><b id="home-count-reading">0</b> tài liệu</span><span class="skill-level">A2 — B1</span></div>
+              <div class="card-decoration decor-pages">▤</div>
+            </button>
+            <button class="skill-card writing-card" data-open-skill="writing">
+              <div class="skill-card-top"><span class="skill-symbol">✎</span><span class="card-arrow">↗</span></div>
+              <div class="skill-card-info"><span class="skill-overline">SKILL 04</span><h3>Writing</h3><p>turn your thoughts into words.</p></div>
+              <div class="skill-card-bottom"><span><b id="home-count-writing">0</b> tài liệu</span><span class="skill-level">A2 — B1</span></div>
+              <div class="card-decoration decor-pen">✧</div>
+            </button>
+          </div>
+
+          <div class="lower-grid">
+            <section class="panel recent-panel">
+              <div class="panel-heading"><div><span class="section-kicker">KEEP IT GOING</span><h2>tài liệu mới nhất</h2></div><button class="text-link" id="viewAllMaterials">xem tất cả <span>→</span></button></div>
+              <div id="recentMaterials" class="recent-list"><div class="empty-inline"><span class="empty-icon">✦</span><div><strong>chưa có tài liệu nào</strong><p>tài liệu giáo viên thêm sẽ xuất hiện ở đây.</p></div></div></div>
+            </section>
+            <section class="panel progress-panel">
+              <div class="panel-heading"><div><span class="section-kicker">A LITTLE EVERY DAY</span><h2>tiến độ học tập</h2></div><span class="progress-spark">✦</span></div>
+              <div class="progress-number"><strong id="completedTotal">0</strong><span> / <b id="materialTotal">0</b> tài liệu đã hoàn thành</span></div>
+              <div class="progress-track"><i id="progressBar"></i></div>
+              <div class="progress-caption"><span>keep growing</span><strong id="progressPercent">0%</strong></div>
+              <div class="progress-quote">“small progress is still progress.” <span>✿</span></div>
+            </section>
+          </div>
+          <footer class="page-footer"><span>made for curious minds</span><b>zoomee<span>.</span></b><span>learn a little. grow a lot.</span></footer>
+        </section>
+
+        <section class="page" id="page-skill">
+          <div class="skill-page-hero" id="skillHero">
+            <div class="skill-hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span id="skillEyebrow">SKILL 01</span></div><h1 id="skillTitle">Listening</h1><p id="skillDescription">train your ears, catch every word.</p><div class="skill-hero-meta"><span>A2 — B1</span><span id="skillMaterialCount">0 tài liệu</span></div></div>
+            <div class="skill-hero-icon" id="skillHeroIcon">♫</div>
+          </div>
+          <div class="materials-toolbar"><div><span class="section-kicker">LEARNING LIBRARY</span><h2>thư viện tài liệu</h2></div><div class="toolbar-actions"><label class="search-box"><span>⌕</span><input id="materialSearch" type="search" placeholder="tìm tài liệu..." /></label><select id="levelFilter" aria-label="lọc theo trình độ"><option value="all">tất cả level</option><option value="A2">A2</option><option value="B1">B1</option></select><button class="primary-button add-material-btn" id="addMaterialBtn">＋ thêm tài liệu</button></div></div>
+          <div class="teacher-notice" id="teacherNotice"><span>✦</span><div class="teacher-notice-copy"><strong>chế độ giáo viên đang bật</strong><p>thêm tài liệu để học sinh có thể luyện tập. tài liệu được lưu trên trình duyệt này.</p></div><div class="teacher-tools"><button class="teacher-tool" id="teacherExport">↓ sao lưu</button><button class="teacher-tool" id="teacherImport">↑ nhập thư viện</button></div></div>
+          <div class="material-grid" id="materialGrid"></div>
+          <footer class="page-footer"><span>made for curious minds</span><b>zoomee<span>.</span></b><span>learn a little. grow a lot.</span></footer>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="uploadModal" aria-hidden="true">
+    <section class="modal upload-modal" role="dialog" aria-modal="true" aria-labelledby="uploadTitle">
+      <div class="modal-head"><div><span class="section-kicker">BUILD YOUR LIBRARY</span><h2 id="uploadTitle">thêm tài liệu mới</h2><p>một tài liệu hay, thêm một bước tiến bộ.</p></div><button class="icon-close" data-close="uploadModal" aria-label="Đóng">×</button></div>
+      <form id="uploadForm">
+        <div class="form-grid">
+          <label class="form-field full-field"><span>tên tài liệu <b>*</b></span><input id="fileTitle" type="text" maxlength="90" placeholder="ví dụ: daily conversations — practice 01" required /></label>
+          <label class="form-field"><span>kỹ năng <b>*</b></span><select id="fileSkill" required><option value="listening">Listening</option><option value="speaking">Speaking</option><option value="reading">Reading</option><option value="writing">Writing</option></select></label>
+          <label class="form-field"><span>trình độ</span><select id="fileLevel"><option value="A2">A2</option><option value="B1">B1</option><option value="A2-B1">A2–B1</option></select></label>
+          <label class="form-field full-field"><span>mô tả ngắn</span><textarea id="fileDescription" rows="2" maxlength="180" placeholder="giới thiệu nội dung hoặc hướng dẫn học sinh..."></textarea></label>
+          <div class="form-field full-field"><span>tệp tài liệu <b>*</b></span><label class="drop-zone" for="fileInput" id="dropZone"><input id="fileInput" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.mp3,.wav,.m4a,.ogg,.mp4,.webm,.png,.jpg,.jpeg,.webp,.txt" required /><span class="upload-cloud">↑</span><strong>nhấn để chọn tệp hoặc kéo thả vào đây</strong><small>pdf, docx, pptx, mp3, mp4, ảnh, txt · tối đa khuyến nghị 30 MB/tệp</small><em id="selectedFileName">chưa chọn tệp</em></label></div>
+        </div>
+        <div class="storage-hint"><span>ⓘ</span> tệp được lưu trong bộ nhớ trình duyệt trên thiết bị này, không tự động đồng bộ sang thiết bị khác.</div>
+        <div class="modal-actions"><button type="button" class="secondary-button" data-close="uploadModal">hủy</button><button type="submit" class="primary-button" id="saveMaterialBtn">lưu tài liệu <span>→</span></button></div>
+      </form>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="previewModal" aria-hidden="true">
+    <section class="modal preview-modal" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+      <div class="modal-head"><div><span class="section-kicker" id="previewSkillLabel">LEARNING MATERIAL</span><h2 id="previewTitle">tên tài liệu</h2><p id="previewDescription"></p></div><button class="icon-close" data-close="previewModal" aria-label="Đóng">×</button></div>
+      <div class="preview-content" id="previewContent"></div>
+      <div class="preview-bottom"><span id="previewMeta"></span><div><button class="secondary-button" id="downloadMaterial">↓ tải xuống</button><button class="primary-button" id="completeMaterial">đánh dấu hoàn thành ✓</button></div></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="importLibraryInput" accept=".json,application/json" hidden />
+  <script src="app.js"></script>
+</body>
+</html>
