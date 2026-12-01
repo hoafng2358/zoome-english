@@ -75,6 +75,19 @@ function safeText(value) {
   return String(value ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
 }
 function openPage(page, skill = null) {
+  if (page === 'vocab' || page === 'grammar') {
+    // Vocabulary & Grammar learning systems (see vocab.js / grammar.js)
+    currentPage = page;
+    $$('.page').forEach(el => el.classList.remove('active'));
+    $$('.nav-item').forEach(el => el.classList.remove('active'));
+    $(`#page-${page}`).classList.add('active');
+    $(`.nav-item[data-page="${page}"]`).classList.add('active');
+    $('#breadcrumbCurrent').textContent = page;
+    $('#sidebar').classList.remove('open');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (window.ZoomeeLearning) window.ZoomeeLearning.open(page);
+    return;
+  }
   currentPage = page;
   $$('.page').forEach(el => el.classList.remove('active'));
   $$('.nav-item').forEach(el => el.classList.remove('active'));
@@ -123,6 +136,7 @@ function setTeacherMode(enabled) {
   $('#teacherNotice').classList.toggle('show', enabled && currentPage !== 'home');
   $$('.add-material-btn').forEach(button => button.style.display = enabled ? '' : 'none');
   renderMaterials();
+  document.dispatchEvent(new CustomEvent('zoomee:teacher', { detail: { enabled } }));
 }
 function materialCard(material) {
   const kind = fileKind(material.fileName, material.fileType);

@@ -8,6 +8,7 @@
   <title>Zoomee — Learn a little. Grow a lot.</title>
   <link rel="icon" type="image/svg+xml" href="logo.svg" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="learning.css" />
 </head>
 <body>
   <div class="app-shell">
@@ -24,6 +25,12 @@
         <button class="nav-item" data-page="speaking"><span class="nav-icon skill-purple">◉</span><span>speaking</span><span class="nav-count" id="count-speaking">0</span></button>
         <button class="nav-item" data-page="reading"><span class="nav-icon skill-green">▤</span><span>reading</span><span class="nav-count" id="count-reading">0</span></button>
         <button class="nav-item" data-page="writing"><span class="nav-icon skill-orange">✎</span><span>writing</span><span class="nav-count" id="count-writing">0</span></button>
+      </nav>
+
+      <div class="side-label side-label-2">luyện tập thêm</div>
+      <nav class="main-nav" aria-label="Từ vựng và ngữ pháp">
+        <button class="nav-item" data-page="vocab"><span class="nav-icon nav-text-icon">Aa</span><span>vocabulary</span><span class="nav-count" id="count-vocab">0</span></button>
+        <button class="nav-item" data-page="grammar"><span class="nav-icon nav-text-icon">§</span><span>grammar</span><span class="nav-count" id="count-grammar">0</span></button>
       </nav>
 
       <div class="sidebar-bottom">
@@ -119,6 +126,9 @@
           <div class="material-grid" id="materialGrid"></div>
           <footer class="page-footer"><span>made for curious minds</span><b>zoomee<span>.</span></b><span>learn a little. grow a lot.</span></footer>
         </section>
+
+        <section class="page" id="page-vocab"><div class="zl-root" id="vocabRoot"></div></section>
+        <section class="page" id="page-grammar"><div class="zl-root" id="grammarRoot"></div></section>
       </div>
     </main>
   </div>
@@ -148,8 +158,19 @@
     </section>
   </div>
 
+  <div class="modal-backdrop" id="learnModal" aria-hidden="true">
+    <section class="modal learn-modal" role="dialog" aria-modal="true" id="learnModalBody"></section>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <input type="file" id="importLibraryInput" accept=".json,application/json" hidden />
+  <input type="file" id="learnImportInput" accept=".json,application/json" hidden />
   <script src="app.js"></script>
+  <script src="data/vocab-data.js"></script>
+  <script src="data/grammar-data.js"></script>
+  <script src="learning-core.js"></script>
+  <script src="vocab.js"></script>
+  <script src="grammar.js"></script>
+  <script src="teacher-learning.js"></script>
 </body>
 </html>
